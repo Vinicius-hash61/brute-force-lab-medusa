@@ -1,0 +1,43 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-11-29 04:15 +0000
+Nmap scan report for alvo-dvwa.brute-force-lab_lab-net (172.18.0.2)
+Host is up (0.000036s latency).
+
+PORT    STATE  SERVICE      VERSION
+21/tcp  closed ftp
+80/tcp  open   http         Apache httpd 2.4.25 ((Debian))
+139/tcp closed netbios-ssn
+445/tcp closed microsoft-ds
+MAC Address: C6:2F:05:FD:43:8A (Unknown)
+
+Nmap scan report for alvo-ftp.brute-force-lab_lab-net (172.18.0.3)
+Host is up (0.000069s latency).
+
+PORT    STATE  SERVICE      VERSION
+21/tcp  open   ftp          vsftpd 3.0.5
+80/tcp  closed http
+139/tcp closed netbios-ssn
+445/tcp closed microsoft-ds
+MAC Address: 16:B9:6D:B5:24:58 (Unknown)
+Service Info: OS: Unix
+
+Nmap scan report for alvo-smb.brute-force-lab_lab-net (172.18.0.5)
+Host is up (0.000031s latency).
+
+PORT    STATE  SERVICE     VERSION
+21/tcp  closed ftp
+80/tcp  closed http
+139/tcp open   netbios-ssn Samba smbd 4
+445/tcp open   netbios-ssn Samba smbd 4
+MAC Address: DE:11:E7:F2:6E:04 (Unknown)
+
+Nmap scan report for fb87faa7fbb1 (172.18.0.4)
+Host is up.
+
+PORT    STATE    SERVICE      VERSION
+21/tcp  filtered ftp
+80/tcp  filtered http
+139/tcp filtered netbios-ssn
+445/tcp filtered microsoft-ds
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 9 IP addresses (4 hosts up) scanned in 15.16 seconds

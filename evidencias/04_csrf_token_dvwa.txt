@@ -1,0 +1,6 @@
+token=b6787bf1cfff6b571c141f4743af179a
+linhas=76
+Login failed
+--- reusando o MESMO token da primeira tentativa, na mesma sessao ---
+linhas=76
+CSRF

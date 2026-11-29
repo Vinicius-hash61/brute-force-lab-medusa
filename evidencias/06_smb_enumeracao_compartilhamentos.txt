@@ -1,0 +1,9 @@
+smbXcli_negprot_smb1_done: No compatible protocol selected by server.
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	publico         Disk      
+	IPC$            IPC       IPC Service (Samba Server)
+Reconnecting with SMB1 for workgroup listing.
+Protocol negotiation to server alvo-smb (for a protocol between LANMAN1 and NT1) failed: NT_STATUS_INVALID_NETWORK_RESPONSE
+Unable to connect with SMB1 -- no workgroup available

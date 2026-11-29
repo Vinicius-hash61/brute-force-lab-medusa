@@ -1,0 +1,20 @@
+ERROR: smbnt.mod: Unknown security mode request: 00. Proceeding using ENCRYPTED password mode.
+ERROR: smbnt.mod: Unknown security mode request: 00. Proceeding using ENCRYPTED password mode.
+ERROR: smbnt.mod: Unknown security mode request: 00. Proceeding using ENCRYPTED password mode.
+ERROR: smbnt.mod: Unknown security mode request: 00. Proceeding using ENCRYPTED password mode.
+ERROR: smbnt.mod: Unknown security mode request: 00. Proceeding using ENCRYPTED password mode.
+ERROR: smbnt.mod: Unknown security mode request: 00. Proceeding using ENCRYPTED password mode.
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+2026-11-29 04:26:31 ACCOUNT CHECK: [smbnt] Host: alvo-smb (1 of 1, 0 complete) User: ana (1 of 3, 0 complete) Password: senha (1 of 10 complete)
+2026-11-29 04:26:31 ACCOUNT FOUND: [smbnt] Host: alvo-smb User: ana Password: senha [ERROR (0xFFFFFF:UNKNOWN_ERROR_CODE)]
+2026-11-29 04:26:31 ACCOUNT CHECK: [smbnt] Host: alvo-smb (1 of 1, 0 complete) User: ana (1 of 3, 1 complete) Password: 123456 (2 of 10 complete)
+2026-11-29 04:26:31 ACCOUNT FOUND: [smbnt] Host: alvo-smb User: ana Password: 123456 [ERROR (0xFFFFFF:UNKNOWN_ERROR_CODE)]
+2026-11-29 04:26:31 ACCOUNT CHECK: [smbnt] Host: alvo-smb (1 of 1, 0 complete) User: admin (2 of 3, 2 complete) Password: 123456 (1 of 10 complete)
+2026-11-29 04:26:31 ACCOUNT FOUND: [smbnt] Host: alvo-smb User: admin Password: 123456 [ERROR (0xFFFFFF:UNKNOWN_ERROR_CODE)]
+2026-11-29 04:26:31 ACCOUNT CHECK: [smbnt] Host: alvo-smb (1 of 1, 0 complete) User: admin (2 of 3, 3 complete) Password: senha (2 of 10 complete)
+2026-11-29 04:26:31 ACCOUNT FOUND: [smbnt] Host: alvo-smb User: admin Password: senha [ERROR (0xFFFFFF:UNKNOWN_ERROR_CODE)]
+2026-11-29 04:26:31 ACCOUNT CHECK: [smbnt] Host: alvo-smb (1 of 1, 0 complete) User: carlos (3 of 3, 4 complete) Password: 123456 (1 of 10 complete)
+2026-11-29 04:26:31 ACCOUNT FOUND: [smbnt] Host: alvo-smb User: carlos Password: 123456 [ERROR (0xFFFFFF:UNKNOWN_ERROR_CODE)]
+2026-11-29 04:26:31 ACCOUNT CHECK: [smbnt] Host: alvo-smb (1 of 1, 0 complete) User: carlos (3 of 3, 5 complete) Password: senha (2 of 10 complete)
+2026-11-29 04:26:31 ACCOUNT FOUND: [smbnt] Host: alvo-smb User: carlos Password: senha [ERROR (0xFFFFFF:UNKNOWN_ERROR_CODE)]

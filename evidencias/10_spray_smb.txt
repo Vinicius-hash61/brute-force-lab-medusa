@@ -1,0 +1,32 @@
+tentativa 1: usuario=ana senha=123456 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 2: usuario=ana senha=senha -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 3: usuario=ana senha=senha123 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 4: usuario=ana senha=admin -> falhou (NT_STATUS_LOGON_FAILURE)
+ENCONTRADO: usuario=ana senha=ana123
+tentativa 6: usuario=ana senha=msfadmin -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 7: usuario=ana senha=password -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 8: usuario=ana senha=qwerty -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 9: usuario=ana senha=12345678 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 10: usuario=ana senha=teste123 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 11: usuario=admin senha=123456 -> falhou (NT_STATUS_LOGON_FAILURE)
+ENCONTRADO: usuario=admin senha=senha
+tentativa 13: usuario=admin senha=senha123 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 14: usuario=admin senha=admin -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 15: usuario=admin senha=ana123 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 16: usuario=admin senha=msfadmin -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 17: usuario=admin senha=password -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 18: usuario=admin senha=qwerty -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 19: usuario=admin senha=12345678 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 20: usuario=admin senha=teste123 -> falhou (NT_STATUS_LOGON_FAILURE)
+ENCONTRADO: usuario=carlos senha=123456
+tentativa 22: usuario=carlos senha=senha -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 23: usuario=carlos senha=senha123 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 24: usuario=carlos senha=admin -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 25: usuario=carlos senha=ana123 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 26: usuario=carlos senha=msfadmin -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 27: usuario=carlos senha=password -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 28: usuario=carlos senha=qwerty -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 29: usuario=carlos senha=12345678 -> falhou (NT_STATUS_LOGON_FAILURE)
+tentativa 30: usuario=carlos senha=teste123 -> falhou (NT_STATUS_LOGON_FAILURE)
+----
+tentativas=30 credenciais_encontradas=3

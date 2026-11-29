@@ -1,0 +1,6 @@
+admin
+ana
+carlos
+msfadmin
+root
+teste

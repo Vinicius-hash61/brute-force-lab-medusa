@@ -1,0 +1,46 @@
+name: brute-force-lab
+
+networks:
+  lab-net:
+    driver: bridge
+    internal: false   # mantido 'false' so para permitir 'apt-get' no build do Kali; sem publicacao de porta para o host, os alvos nao sao alcancaveis de fora do Docker
+
+services:
+  kali:
+    build:
+      context: ./dockerfiles
+      dockerfile: Dockerfile.kali
+    container_name: kali
+    restart: unless-stopped
+    networks: [lab-net]
+    tty: true
+    stdin_open: true
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+
+  alvo-ftp:
+    build:
+      context: ./dockerfiles
+      dockerfile: Dockerfile.ftp
+    container_name: alvo-ftp
+    restart: unless-stopped
+    networks: [lab-net]
+
+  alvo-dvwa:
+    image: vulnerables/web-dvwa:latest
+    container_name: alvo-dvwa
+    restart: unless-stopped
+    networks: [lab-net]
+
+  alvo-smb:
+    image: dperson/samba:latest
+    container_name: alvo-smb
+    restart: unless-stopped
+    networks: [lab-net]
+    command: >
+      -p
+      -u "ana;ana123"
+      -u "carlos;123456"
+      -u "admin;senha"
+      -s "publico;/share;yes;no;no;all"

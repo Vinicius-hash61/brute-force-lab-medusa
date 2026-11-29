@@ -1,0 +1,7 @@
+FROM debian:stable-slim
+RUN mkdir -p /var/run/vsftpd/empty
+RUN apt-get update && apt-get install -y --no-install-recommends vsftpd     && apt-get clean && rm -rf /var/lib/apt/lists/*
+RUN useradd -m -s /bin/bash msfadmin && echo "msfadmin:msfadmin" | chpasswd
+COPY vsftpd.conf /etc/vsftpd.conf
+EXPOSE 21 30000-30009
+CMD ["/usr/sbin/vsftpd", "/etc/vsftpd.conf"]
